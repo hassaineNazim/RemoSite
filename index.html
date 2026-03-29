@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remo Scan — Mangez mieux</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect width="28" height="28" rx="8" fill="#16A34A"/>
+          <path d="M8 14h3l2-5 3 10 2-7 2 2h2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Remo<span>Scan</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#how">Fonctionnement</a></li>
+        <li><a href="#bienfaits">Bienfaits</a></li>
+        <li><a href="#avis">Avis</a></li>
+      </ul>
+      <a href="#cta" class="btn-primary nav-cta">Télécharger</a>
+      <button class="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shape"></div>
+    <div class="hero-content">
+      <div class="badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#16A34A" stroke-width="2"/><path d="M9 12l2 2 4-4" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Nutrition intelligente
+      </div>
+      <h1>Mangez mieux<br>avec <em>Remo Scan</em></h1>
+      <p class="hero-sub">
+        Scannez vos aliments, obtenez leur score nutritionnel et découvrez des alternatives plus saines — en quelques secondes.
+      </p>
+      <div class="hero-btns">
+        <a href="#cta" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 16l-4-4h3V4h2v8h3l-4 4z" fill="white"/><path d="M20 18H4v2h16v-2z" fill="white"/></svg>
+          Télécharger l'app
+        </a>
+        <a href="#how" class="btn-ghost">Voir comment ça marche</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>50k+</strong>
+          <span>Utilisateurs actifs</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>4.8</strong>
+          <span>Note moyenne</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>2M+</strong>
+          <span>Produits scannés</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <!-- Main phone -->
+      <div class="hero-phone">
+        <div class="hero-phone-notch"></div>
+        <div class="hero-phone-screen">
+          <!-- App header -->
+          <div class="app-header">
+            <span class="app-title">Analyse</span>
+            <div class="app-avatar"></div>
+          </div>
+          <!-- Scan zone -->
+          <div class="scan-zone">
+            <div class="scan-corner tl"></div>
+            <div class="scan-corner tr"></div>
+            <div class="scan-corner bl"></div>
+            <div class="scan-corner br"></div>
+            <div class="scan-laser"></div>
+            <div class="scan-product-visual">
+              <svg width="40" height="52" viewBox="0 0 40 52" fill="none">
+                <rect x="2" y="2" width="36" height="48" rx="4" fill="#E5E7EB"/>
+                <rect x="8" y="8" width="24" height="10" rx="2" fill="#9CA3AF"/>
+                <rect x="8" y="24" width="18" height="2" rx="1" fill="#D1D5DB"/>
+                <rect x="8" y="29" width="22" height="2" rx="1" fill="#D1D5DB"/>
+                <rect x="8" y="34" width="14" height="2" rx="1" fill="#D1D5DB"/>
+              </svg>
+            </div>
+          </div>
+          <!-- Result card -->
+          <div class="result-card">
+            <div class="result-score-ring">
+              <svg width="52" height="52" viewBox="0 0 52 52">
+                <circle cx="26" cy="26" r="22" fill="none" stroke="#E5E7EB" stroke-width="4"/>
+                <circle cx="26" cy="26" r="22" fill="none" stroke="#16A34A" stroke-width="4"
+                  stroke-dasharray="110 138" stroke-dashoffset="34" stroke-linecap="round"
+                  transform="rotate(-90 26 26)"/>
+                <text x="26" y="31" text-anchor="middle" font-size="13" font-weight="800" fill="#16A34A" font-family="sans-serif">A</text>
+              </svg>
+            </div>
+            <div class="result-info">
+              <div class="result-name">Granola Bio</div>
+              <div class="result-sub">Excellent choix nutritionnel</div>
+              <div class="result-tags">
+                <span class="tag tag-green">Sans additifs</span>
+                <span class="tag tag-blue">Riche en fibres</span>
+              </div>
+            </div>
+          </div>
+          <!-- Nutriments bars -->
+          <div class="nutri-bars">
+            <div class="nutri-row">
+              <span>Protéines</span>
+              <div class="nutri-bar"><div class="nutri-fill" style="width:72%"></div></div>
+              <span class="nutri-val">7.2g</span>
+            </div>
+            <div class="nutri-row">
+              <span>Glucides</span>
+              <div class="nutri-bar"><div class="nutri-fill" style="width:55%; background:#F59E0B"></div></div>
+              <span class="nutri-val">28g</span>
+            </div>
+            <div class="nutri-row">
+              <span>Fibres</span>
+              <div class="nutri-bar"><div class="nutri-fill" style="width:88%"></div></div>
+              <span class="nutri-val">4.4g</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating cards -->
+      <div class="float-card float-card-1">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#F59E0B"/></svg>
+        <div>
+          <strong>4.8 / 5</strong>
+          <span>App Store</span>
+        </div>
+      </div>
+      <div class="float-card float-card-2">
+        <div class="fc-dot"></div>
+        <div>
+          <strong>+12 scans</strong>
+          <span>aujourd'hui</span>
+        </div>
+      </div>
+      <div class="float-card float-card-3">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 7l-8 8-4-4-4 4" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <strong>Score amélioré</strong>
+          <span>de 34% ce mois</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-label">Fonctionnement</div>
+      <h2>Analysez vos produits<br>en 3 secondes</h2>
+      <p class="section-sub">Un simple scan suffit pour obtenir une analyse nutritionnelle complète et des recommandations personnalisées.</p>
+
+      <div class="how-grid">
+        <div class="how-phones">
+          <div class="phone-duo">
+            <div class="phone-s phone-s-back">
+              <div class="ps-screen">
+                <div class="ps-header">
+                  <div class="ps-dot"></div>
+                  <div class="ps-bar short"></div>
+                </div>
+                <div class="ps-scan-area">
+                  <div class="ps-scan-line"></div>
+                </div>
+                <div class="ps-result mini">
+                  <div class="ps-score">B+</div>
+                  <div class="ps-bars-mini">
+                    <div style="height:55%"></div>
+                    <div style="height:80%"></div>
+                    <div style="height:40%"></div>
+                    <div style="height:65%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="phone-s phone-s-front">
+              <div class="ps-notch"></div>
+              <div class="ps-screen">
+                <div class="ps-header">
+                  <div class="ps-dot active"></div>
+                  <div class="ps-bar"></div>
+                </div>
+                <div class="ps-scan-area">
+                  <div class="ps-corners">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="ps-scan-line"></div>
+                </div>
+                <div class="ps-result">
+                  <div class="ps-score-badge">A</div>
+                  <div class="ps-product-info">
+                    <div class="ps-product-name"></div>
+                    <div class="ps-product-sub"></div>
+                  </div>
+                </div>
+                <div class="ps-bars-mini full">
+                  <div style="height:60%"></div>
+                  <div style="height:85%"></div>
+                  <div style="height:45%"></div>
+                  <div style="height:70%"></div>
+                  <div style="height:90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="how-features">
+          <div class="feature-item">
+            <div class="feat-num">01</div>
+            <div class="feat-icon feat-green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="3" stroke="white" stroke-width="2"/>
+                <path d="M9 9h6M9 12h6M9 15h4" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="17" cy="17" r="4" fill="white"/>
+                <path d="M17 15v2l1 1" stroke="#16A34A" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="feat-body">
+              <h3>Scan Instantané</h3>
+              <p>Pointez votre caméra vers le code-barres du produit et obtenez une analyse immédiate en moins de 3 secondes.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feat-num">02</div>
+            <div class="feat-icon feat-emerald">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="white" stroke-width="2"/>
+                <circle cx="12" cy="9" r="2.5" stroke="white" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="feat-body">
+              <h3>Score de Santé</h3>
+              <p>Chaque produit reçoit une note de A à E basée sur ses nutriments, additifs, et niveau de transformation.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feat-num">03</div>
+            <div class="feat-icon feat-teal">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4 6h16M4 10h16M4 14h12M4 18h8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="19" cy="16" r="3" fill="white"/>
+                <path d="M18 16l.8.8 1.7-1.6" stroke="#0D9488" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="feat-body">
+              <h3>Meilleures Alternatives</h3>
+              <p>Remo Scan suggère automatiquement des produits similaires avec un meilleur profil nutritionnel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIENFAITS -->
+  <section class="bienfaits" id="bienfaits">
+    <div class="container">
+      <div class="section-label">Bénéfices</div>
+      <h2>Découvrez les bienfaits</h2>
+      <p class="section-sub">Remo Scan vous aide à atteindre vos objectifs nutritionnels et à comprendre l'impact réel de votre alimentation.</p>
+
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M13 2L4.09 12.26A1 1 0 005 14h6.5l-1.5 8 8.91-10.26A1 1 0 0018 10h-6.5L13 2z" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Énergie</h3>
+          <p>Identifiez les aliments qui vous apportent une énergie durable tout au long de la journée, sans coups de fatigue post-repas.</p>
+          <a href="#" class="link-more">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+
+        <div class="card card-accent">
+          <div class="card-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M6.5 6.5h.01M17.5 6.5h.01M6 17.5C6 19.43 8.69 21 12 21s6-1.57 6-3.5" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M3 6.5C3 4.57 7.03 3 12 3s9 1.57 9 3.5v11C21 19.43 16.97 21 12 21S3 19.43 3 17.5v-11z" stroke="#16A34A" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <h3>Protéines</h3>
+          <p>Suivez votre apport protéique au quotidien et découvrez les meilleures sources selon vos objectifs sportifs ou de bien-être.</p>
+          <a href="#" class="link-more">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9z" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 22C12 17.03 8.03 13 3 13c0 4.97 4.03 9 9 9z" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 3c0 4.97-3.03 9-9 9" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Fibres</h3>
+          <p>Assurez un apport suffisant en fibres pour favoriser une bonne digestion et maintenir un microbiote intestinal équilibré.</p>
+          <a href="#" class="link-more">En savoir plus <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="avis">
+    <div class="container">
+      <div class="section-label">Témoignages</div>
+      <h2>Aimé par notre communauté</h2>
+      <div class="rating-summary">
+        <div class="rating-big">4.8</div>
+        <div class="rating-detail">
+          <div class="stars-svg">
+            <svg width="100" height="18" viewBox="0 0 100 18"><text y="16" font-size="18" fill="#F59E0B">★★★★★</text></svg>
+          </div>
+          <span>6 240 avis vérifiés</span>
+        </div>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="quote-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z" fill="#DCFCE7"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" fill="#DCFCE7"/></svg>
+          </div>
+          <p>Remo Scan a totalement transformé ma façon de faire les courses. Je suis enfin consciente de ce que je mets dans mon assiette.</p>
+          <div class="testi-footer">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-author">
+              <div class="avatar av1">ML</div>
+              <div>
+                <strong>Marie L.</strong>
+                <span>Utilisatrice depuis 6 mois</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card testi-featured">
+          <div class="quote-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z" fill="rgba(255,255,255,.2)"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" fill="rgba(255,255,255,.2)"/></svg>
+          </div>
+          <p>Enfin une app qui explique vraiment ce que je mange. Les alternatives proposées sont toujours pertinentes et accessibles.</p>
+          <div class="testi-footer">
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-author">
+              <div class="avatar av2">TK</div>
+              <div>
+                <strong>Thomas K.</strong>
+                <span>Utilisateur depuis 1 an</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="quote-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z" fill="#DCFCE7"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" fill="#DCFCE7"/></svg>
+          </div>
+          <p>Interface claire, résultats fiables et explications simples. Je recommande à toute ma famille, même à mes parents peu tech.</p>
+          <div class="testi-footer">
+            <div class="testi-stars">★★★★☆</div>
+            <div class="testi-author">
+              <div class="avatar av3">SR</div>
+              <div>
+                <strong>Sophie R.</strong>
+                <span>Utilisatrice depuis 3 mois</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg-orb cta-orb-1"></div>
+    <div class="cta-bg-orb cta-orb-2"></div>
+    <div class="container cta-inner">
+      <div class="cta-badge">Disponible gratuitement</div>
+      <h2>Prêt à transformer<br>votre alimentation ?</h2>
+      <p>Rejoignez plus de 50 000 personnes qui améliorent leur santé grâce à Remo Scan. Téléchargement gratuit, sans engagement.</p>
+      <div class="store-btns">
+        <a href="#" class="store-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <div class="store-btn-text">
+            <span>Disponible sur</span>
+            <strong>App Store</strong>
+          </div>
+        </a>
+        <a href="#" class="store-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.64.24.99.2l12.45-12.45L13.06 8l-9.88 15.76zM20.9 10.61l-2.96-1.67-3.33 3.33 3.33 3.34 2.99-1.69c.85-.48.85-1.83-.03-2.31zM2.01 1.28C1.97 1.43 1.94 1.6 1.94 1.79v20.42c0 .19.03.36.07.51l.07.07 11.44-11.44v-.28L2.08 1.21l-.07.07zM13.06 12.55l3.06-3.06-10.48-5.9 7.42 8.96z"/></svg>
+          <div class="store-btn-text">
+            <span>Disponible sur</span>
+            <strong>Google Play</strong>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="8" fill="#16A34A"/><path d="M8 14h3l2-5 3 10 2-7 2 2h2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Remo<span>Scan</span>
+          </div>
+          <p>L'application qui vous aide à mieux manger chaque jour, un scan à la fois.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Produit</h4>
+          <a href="#">Fonctionnement</a>
+          <a href="#">Bienfaits</a>
+          <a href="#">Télécharger</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Légal</h4>
+          <a href="#">Confidentialité</a>
+          <a href="#">Conditions d'utilisation</a>
+          <a href="#">Cookies</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Contact</h4>
+          <a href="#">Support</a>
+          <a href="#">Presse</a>
+          <a href="#">Partenariats</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 RemoScan. Tous droits réservés.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
