@@ -1,0 +1,66 @@
+/* ─── CTA SECTION ───────────────────────────────────────── */
+.cta-section {
+  background: linear-gradient(135deg, #0A2416 0%, #14532D 40%, #065F46 100%);
+  padding: 100px 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background orbs */
+.cta-bg-orb { position: absolute; border-radius: 50%; pointer-events: none; }
+.cta-orb-1 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(22,163,74,.25) 0%, transparent 70%);
+  top: -200px; left: -100px;
+}
+.cta-orb-2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(16,185,129,.2) 0%, transparent 70%);
+  bottom: -180px; right: -50px;
+}
+
+.cta-inner { position: relative; z-index: 1; }
+
+/* Badge */
+.cta-badge {
+  display: inline-block;
+  background: rgba(255,255,255,.1);
+  color: rgba(255,255,255,.85);
+  font-size: .75rem; font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 50px;
+  border: 1px solid rgba(255,255,255,.15);
+  margin-bottom: 20px;
+}
+
+.cta-inner h2 { color: white; font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 16px; }
+.cta-inner p  { color: rgba(255,255,255,.7); font-size: 1.05rem; max-width: 480px; margin: 0 auto 44px; line-height: 1.7; }
+
+/* Store buttons */
+.store-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+.store-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,.08);
+  color: white;
+  border: 1px solid rgba(255,255,255,.2);
+  padding: 14px 26px;
+  border-radius: 14px;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  transition: background .2s, border-color .2s, transform .18s;
+  min-width: 180px;
+}
+.store-btn:hover {
+  background: rgba(255,255,255,.16);
+  border-color: rgba(255,255,255,.4);
+  transform: translateY(-3px);
+}
+.store-btn-text { text-align: left; }
+.store-btn-text span   { display: block; font-size: .7rem; color: rgba(255,255,255,.6); }
+.store-btn-text strong { font-size: .98rem; font-weight: 700; }

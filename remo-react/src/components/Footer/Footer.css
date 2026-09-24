@@ -1,0 +1,75 @@
+/* ─── FOOTER ─────────────────────────────────────────────── */
+footer {
+  background: var(--dark);
+  padding: 56px 28px 28px;
+}
+.footer-inner { max-width: 1080px; margin: 0 auto; }
+
+/* Top row: brand + link groups */
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.footer-brand .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem; font-weight: 800;
+  color: white;
+  letter-spacing: -.03em;
+  margin-bottom: 14px;
+}
+.footer-brand .footer-logo span { color: var(--green-light); }
+.footer-brand p { color: #6B7280; font-size: .88rem; line-height: 1.65; max-width: 220px; }
+
+.footer-links-group h4 {
+  font-size: .78rem; font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #9CA3AF;
+  margin-bottom: 18px;
+}
+.footer-links-group a {
+  display: block;
+  color: #6B7280;
+  font-size: .88rem;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color .2s;
+}
+.footer-links-group a:hover { color: white; }
+
+/* Bottom row: copyright + social icons */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-bottom p { color: #4B5563; font-size: .82rem; }
+
+.footer-social { display: flex; gap: 12px; }
+.footer-social a {
+  width: 34px; height: 34px;
+  border-radius: 8px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.08);
+  display: flex; align-items: center; justify-content: center;
+  color: #9CA3AF;
+  text-decoration: none;
+  transition: background .2s, color .2s;
+}
+.footer-social a:hover { background: rgba(255,255,255,.12); color: white; }
+
+/* ─── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 860px) { .footer-top { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .footer-top    { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+}

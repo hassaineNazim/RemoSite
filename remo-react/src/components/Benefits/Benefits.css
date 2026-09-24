@@ -1,0 +1,70 @@
+/* ─── BENEFITS SECTION ──────────────────────────────────── */
+.benefits {
+  padding: 96px 0;
+  text-align: center;
+}
+
+/* 3-column card grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* ─── CARDS ──────────────────────────────────────────────── */
+.card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 36px 30px;
+  border: 1px solid var(--border);
+  text-align: left;
+  transition: transform .22s, box-shadow .22s, border-color .22s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow);
+  border-color: #BBF7D0;
+}
+
+/* Accent (green) card */
+.card-accent {
+  background: var(--green);
+  border-color: transparent;
+}
+.card-accent h3,
+.card-accent p { color: white; }
+.card-accent p { color: rgba(255,255,255,.8); }
+.card-accent .card-icon-wrap { background: rgba(255,255,255,.15); }
+.card-accent .card-icon-wrap svg path,
+.card-accent .card-icon-wrap svg circle { stroke: white; }
+.card-accent .link-more { color: white; }
+.card-accent .link-more svg path { stroke: white; }
+
+/* Icon */
+.card-icon-wrap {
+  width: 52px; height: 52px;
+  background: var(--green-pale);
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 20px;
+}
+
+.card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; }
+.card p  { color: var(--muted); font-size: .9rem; margin-bottom: 22px; line-height: 1.65; }
+
+/* "En savoir plus" link */
+.link-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--green);
+  font-weight: 600;
+  font-size: .88rem;
+  text-decoration: none;
+  transition: gap .18s;
+}
+.link-more:hover { gap: 10px; }
+
+/* ─── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 860px) { .cards-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .cards-grid { grid-template-columns: 1fr; } }
